@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-22 21:59+0000\n"
+"PO-Revision-Date: 2026-12-23 04:30+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -281,7 +281,7 @@ msgid "argument must be the fit of a multistate hazard  model"
 msgstr ""
 
 msgid "The following arguments to anova.coxphms(..)"
-msgstr ""
+msgstr "Les arguments suivants de anova.coxphms(..)"
 
 msgid "All arguments must be multistate hazard models"
 msgstr ""
@@ -305,13 +305,13 @@ msgid "models must be in increasing order of complexity"
 msgstr ""
 
 msgid "model"
-msgstr ""
+msgstr "modèle"
 
 msgid "contains variables not in model"
-msgstr ""
+msgstr "contient des variables qui ne sont pas dans le modèle"
 
 msgid "all models must have the same response"
-msgstr ""
+msgstr "tous les modèles doivent avoir la même réponse"
 
 msgid "Some fit objects deleted because response differs from the first model"
 msgstr ""
@@ -347,13 +347,13 @@ msgid "invalid value for timefix option"
 msgstr ""
 
 msgid "weights must be numeric"
-msgstr ""
+msgstr "les poids doivent être numériques"
 
 msgid "weights must be finite"
-msgstr ""
+msgstr "les poids doivent être finis"
 
 msgid "weights must be non-negative"
-msgstr ""
+msgstr "les poids ne peuvent pas être négatifs"
 
 msgid "id is required for start-stop data"
 msgstr ""
@@ -1997,10 +1997,10 @@ msgid "all additional argments must have a name"
 msgstr ""
 
 msgid "argument(s)"
-msgstr ""
+msgstr "argument(s)"
 
 msgid "not a recognized type"
-msgstr ""
+msgstr "type non reconnu"
 
 msgid "on the first call 'id' must be a single variable name"
 msgstr ""
@@ -2036,7 +2036,7 @@ msgid "first call has created overlapping or duplicated time intervals"
 msgstr ""
 
 msgid "argument"
-msgstr ""
+msgstr "argument"
 
 msgid "is not the same length as id"
 msgstr ""
@@ -2072,28 +2072,28 @@ msgid "invalid value for a status variable"
 msgstr ""
 
 msgid "into a cumtdc"
-msgstr ""
+msgstr "dans un cumtdc"
 
 msgid "tdc initial value must be of length 1"
-msgstr ""
+msgstr "la valeur initiale de tdc doit être de longueur 1"
 
 msgid "cumtdc initial value must be numeric"
-msgstr ""
+msgstr "la valeur initiale de cumtdc doit être numérique"
 
 msgid "data and starting value do not agree on data type"
 msgstr ""
 
 msgid "length mismatch"
-msgstr ""
+msgstr "longueurs différentes"
 
 msgid "y needs to be of (tstart, tstop) form"
-msgstr ""
+msgstr "y doit être de la forme (tstart, tstop)"
 
 msgid "coef method not applicable for survfit objects"
-msgstr ""
+msgstr "la méthode coef ne s'applique pas aux objets survfit"
 
 msgid "vcov method not applicable for survfit objects"
-msgstr ""
+msgstr "la méthode vcov ne s'applique pas aux objets survfit"
 
 msgid "confint method not defined for survfit objects,"
 msgstr ""
@@ -2102,19 +2102,19 @@ msgid "use quantile for confidence intervals of the median survival"
 msgstr ""
 
 msgid "invalid variable type"
-msgstr ""
+msgstr "type incorrect de variable"
 
 msgid "wrong length for x or id"
-msgstr ""
+msgstr "longueur incorrecte de x ou id"
 
 msgid "a fit argument is required"
-msgstr ""
+msgstr "un argument d'ajustement est nécessaire"
 
 msgid "the fit does not have a terms structure"
 msgstr ""
 
 msgid "a term argument is required"
-msgstr ""
+msgstr "un argument term est nécessaire"
 
 msgid "a numeric term must be an integer between 1 and max terms in the fit"
 msgstr ""
@@ -2132,19 +2132,19 @@ msgid "continuous variables require the levels argument"
 msgstr ""
 
 msgid "levels list requires named elements"
-msgstr ""
+msgstr "la liste des niveaux nécessite des éléments nommés"
 
 msgid "levels information not found for:"
-msgstr ""
+msgstr "information sur les niveaux non trouvée pour :"
 
 msgid "levels data frame has duplicates"
-msgstr ""
+msgstr "le data frame des niveaux possède des doublons"
 
 msgid "levels matrix has the wrong number of columns"
-msgstr ""
+msgstr "nombre incorrect de colonnes dans la matrice des niveaux"
 
 msgid "matrix column names do no match the variable list"
-msgstr ""
+msgstr "le nom des colonnes de la matrice ne correspond pas à la liste des variables"
 
 msgid "multicolumn levels matrix requires column names"
 msgstr ""
@@ -2168,7 +2168,7 @@ msgid "not yet done 2"
 msgstr "2 non encore réalisé"
 
 msgid "pairwise tests need at least 2 groups"
-msgstr ""
+msgstr "Les tests par paires nécessitent au moins 2 groupes"
 
 msgid "don't know how to do a linear contrast for this term"
 msgstr "manque la manière de faire le contraste linéaire pour ce terme"
