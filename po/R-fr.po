@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-23 15:54+0000\n"
+"PO-Revision-Date: 2026-12-24 03:03+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -278,13 +278,13 @@ msgid "models do not have the same strata"
 msgstr "les modèles n'ont pas tous le même strata"
 
 msgid "argument must be the fit of a multistate hazard  model"
-msgstr ""
+msgstr "l'argument doit être l'ajustement à un modèle de risque multi-états"
 
 msgid "The following arguments to anova.coxphms(..)"
 msgstr "Les arguments suivants de anova.coxphms(..)"
 
 msgid "All arguments must be multistate hazard models"
-msgstr ""
+msgstr "Tous les arguments doivent être des modèles de risques multi-états"
 
 msgid "anova not yet available for multistate"
 msgstr "anova n'est pas encore disponible pour le multi-états"
@@ -299,7 +299,7 @@ msgid "models were not all fit to the same dataset"
 msgstr "tous les modèles n'ont pas été ajustés sur le même ensemble de données"
 
 msgid "not all models have the same structure of baseline hazards"
-msgstr ""
+msgstr "les modèles n'ont pas tous la même structure des risques de base"
 
 msgid "models must be in increasing order of complexity"
 msgstr "les modèles doivent être dans l'ordre de complexité croissante"
@@ -341,7 +341,7 @@ msgid "response must be a Surv object"
 msgstr "la réponse doit être un objet Surv"
 
 msgid "response must be right censored"
-msgstr ""
+msgstr "la réponse doit être censurée à droite"
 
 msgid "invalid value for timefix option"
 msgstr "valeur incorrecte de l'option timefix"
@@ -407,13 +407,13 @@ msgid "Cox model doesn't support \""
 msgstr "le modèle Cox ne prend pas en charge \""
 
 msgid "censored observations not in subcohort"
-msgstr ""
+msgstr "les observations censurées ne sont pas en sous-cohorte"
 
 msgid "Invalid method"
 msgstr "méthode incorrecte"
 
 msgid "robust variance plus the exact method is not supported"
-msgstr ""
+msgstr "variance robuste et méthode exacte ne sont pas pris en charge"
 
 msgid "weights ignored: not possible for the exact method"
 msgstr "poiuds ignorés : impossible pour la méthode exacte"
@@ -601,49 +601,49 @@ msgid "an id statement is required for multi-state models"
 msgstr ""
 
 msgid "all observations deleted due to missing"
-msgstr ""
+msgstr "toutes les observations supprimées à cause de l'ensemble des données absentes"
 
 msgid "data set fails survcheck for one or more subjects"
-msgstr ""
+msgstr "ont échoué dans survcheck sur un ou plusieurs sujets"
 
 msgid "formula has a shared hazard of A:B + A:C"
-msgstr ""
+msgstr "la formule a un risque partagé de type A:B + A:C,"
 
 msgid "type, See the 'common starting starting"
-msgstr ""
+msgstr "voir la section 'état initial commun'"
 
 msgid "state' section in the 'Shared"
-msgstr ""
+msgstr "dans les"
 
 msgid "coefficients and shared baselines'"
-msgstr ""
+msgstr "'Coefficients partagés et les bases partagées'"
 
 msgid "vignette"
 msgstr "vignette"
 
 msgid "all observations deleted due to missing values"
-msgstr ""
+msgstr "toutes les observations ont été supprimées à cause des valeurs manquantes"
 
 msgid "offsets must lead to a finite risk score"
-msgstr ""
+msgstr "les décalages doivent conduire à un score fini de risque"
 
 msgid "ties='exact' not supported for multistate"
-msgstr ""
+msgstr "ties='exact' n'est pas pris en charge pour le multi-états"
 
 msgid "data contains an infinite predictor"
-msgstr ""
+msgstr "les données contiennent un prédicteur infini"
 
 msgid "wrong length for init argument"
-msgstr ""
+msgstr "longueur incorrecte de l'argument d'initialisation"
 
 msgid "initial values lead to overflow or underflow of the exp function"
-msgstr ""
+msgstr "les valeurs initiales conduisent à un débordement par le haut ou par le bas de la fonction exp"
 
 msgid "the robust variance is not defined for a penalized model, option ignored"
 msgstr ""
 
 msgid "Penalty terms cannot be in an interaction"
-msgstr ""
+msgstr "Les termes de pénalité ne peuvent pas être dans une interaction"
 
 msgid "Unknown method to ties"
 msgstr ""
