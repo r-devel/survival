@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-23 11:45+0000\n"
+"PO-Revision-Date: 2026-12-23 15:54+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -248,13 +248,13 @@ msgid "Can't do anova tables with robust variances"
 msgstr "Impossible de faire les tables anova avec des variances robustes"
 
 msgid "anova method not yet available for multi-state coxph fits"
-msgstr "la méthode anova n'est pas encore disponible pour les ajustements coxph multi états"
+msgstr "la méthode anova n'est pas encore disponible pour les ajustements coxph multi-états"
 
 msgid "All arguments must be Cox models"
 msgstr "Tous les arguments doivent être des modèles Cox"
 
 msgid "anova command does not handle frailty terms"
-msgstr ""
+msgstr "la commande anova ne s'applique pas aux terms frailty"
 
 msgid "First argument must be a list"
 msgstr "Le premier argument doit être une liste"
@@ -287,7 +287,7 @@ msgid "All arguments must be multistate hazard models"
 msgstr ""
 
 msgid "anova not yet available for multistate"
-msgstr "anova n'est pas encore disponible pour le multi états"
+msgstr "anova n'est pas encore disponible pour le multi-états"
 
 msgid "must have more than one model"
 msgstr "plusieurs modèles sont attendus"
@@ -320,16 +320,16 @@ msgid "The first model has a different response from the rest"
 msgstr "Les premier modèle a une réponse différente de celle des autres"
 
 msgid "need terms object"
-msgstr ""
+msgstr "nécessite un objet terms"
 
 msgid "argument is not really a model matrix"
 msgstr "l'argument n'est pas réellement une matrice de modèle"
 
 msgid "terms argument is not a terms object"
-msgstr ""
+msgstr "l'argument terms n'est pas un objet terms"
 
 msgid "the basehaz function is not implemented for multi-state models"
-msgstr ""
+msgstr "la fonction basehaz ne s'applique pas aux modèles multi-états"
 
 msgid "must be a coxph object"
 msgstr "doit être un objet coxph"
@@ -356,25 +356,25 @@ msgid "weights must be non-negative"
 msgstr "les poids ne peuvent pas être négatifs"
 
 msgid "id is required for start-stop data"
-msgstr ""
+msgstr "un identifiant est nécessaire pour les données début-arrêt"
 
 msgid "one or more flags are >0 in survcheck"
-msgstr ""
+msgstr "un ou plusieurs drapeaux sont >0 dans survcheck"
 
 msgid "delayed entry is not yet implemented"
-msgstr ""
+msgstr "l'entrée retardée n'est pas encore implémentée"
 
 msgid "Multiple records per id not allowed"
-msgstr ""
+msgstr "il n'est pas possible d'avoir plusieurs enregistrements pour un identifiant"
 
 msgid "Permissible values for subcohort indicator are 0/1 or TRUE/FALSE"
-msgstr ""
+msgstr "Les valeurs autorisées pour l'indicateur subcohort sont 0 / 1 ou TRUE / FALSE"
 
 msgid "Number of records greater than cohort size"
-msgstr ""
+msgstr "Le nombre d'enregistrements est supérieur à la taille de la cohorte"
 
 msgid "`robust' not implemented for stratified analysis."
-msgstr ""
+msgstr "`robust' n'est pas implémenté pour l'analyse stratifiée."
 
 msgid "method ("
 msgstr "la méthode ("
@@ -398,13 +398,13 @@ msgid "'stratum' ignored for method ("
 msgstr "'stratum' ignoré pour la méthode ("
 
 msgid "cohort size must be a scalar for unstratified analysis"
-msgstr ""
+msgstr "la taille de la cohorte doit être un scalaire pour l'analyse stratifiée"
 
 msgid "Population smaller than sample in some strata"
-msgstr ""
+msgstr "La population est plus petite que l'échantillon de certains strata"
 
 msgid "Cox model doesn't support \""
-msgstr ""
+msgstr "le modèle Cox ne prend pas en charge \""
 
 msgid "censored observations not in subcohort"
 msgstr ""
@@ -416,31 +416,33 @@ msgid "robust variance plus the exact method is not supported"
 msgstr ""
 
 msgid "weights ignored: not possible for the exact method"
-msgstr ""
+msgstr "poiuds ignorés : impossible pour la méthode exacte"
 
 msgid "predicted survival curves are not defined for a clogit model"
-msgstr ""
+msgstr "les courbes survival prédites ne sont pas définies pour un modèle clogit"
 
 msgid "No (non-missing) observations"
-msgstr ""
+msgstr "Aucune observation trouvée"
 
 msgid "timewt option not supported for (time1, time2) data"
-msgstr ""
+msgstr "l'option timewt n'est pas prise en charge pour les données (time1, time2)"
 
 msgid "left hand side of the formula must be a numeric vector,\n survival object, or an orderable factor"
 msgstr ""
+"le membre gauche de la formule doit être un vecteur numérique,\n"
+" un objet survival, ou un facteur triable"
 
 msgid "Offset terms not allowed"
-msgstr ""
+msgstr "terms n'est pas autorisé pour le décalage"
 
 msgid "Cluster can not be used in an interaction"
-msgstr ""
+msgstr "Cluster ne peut pas être utilisé dans une interaction"
 
 msgid "ymin must be a single number"
-msgstr ""
+msgstr "ymin doit être une seul nombre"
 
 msgid "ymax must be a single number"
-msgstr ""
+msgstr "ymax doit être un seul nombre"
 
 msgid "the reverse argument must be TRUE/FALSE"
 msgstr "l'argument reverse doit valoir TRUE / FALSE"
@@ -467,79 +469,79 @@ msgid "left or interval censored data is not supported"
 msgstr ""
 
 msgid "multiple state survival is not supported"
-msgstr ""
+msgstr "survival multi-états n'est pas pris en charge"
 
 msgid "keepstrata argument must be logical or numeric"
-msgstr ""
+msgstr "l'argument keepstrata doit être booléen ou numérique"
 
 msgid "program error, notify author"
-msgstr ""
+msgstr "erreur logicielle, veuillez avertir l'auteur"
 
 msgid "cannot yet handle models with tt terms"
-msgstr ""
+msgstr "il n'est pas encore possible d'utiliser les modèles avec tt terms"
 
 msgid "left hand side of the formula  must be a numeric vector or a survival object"
-msgstr ""
+msgstr "le membre gauche de la formule doit être un vecteur numérique ou un objet survival"
 
 msgid "newdata not allowed for tt() terms"
-msgstr ""
+msgstr "newdata n'est pas autorisé avec tt() terms"
 
 msgid "argument is not an appropriate fit object"
-msgstr ""
+msgstr "l'argument n'est pas un objet de réajustement approprié"
 
 msgid "all models must have the same sample size"
-msgstr ""
+msgstr "tous les modèles doivent avoir la même taille d'échantillons"
 
 msgid "models do not have the same response vector"
-msgstr ""
+msgstr "les modèles n'ont pas tous la même réponse de vecteur"
 
 msgid "all models must have the same weight vector"
-msgstr ""
+msgstr "tous les modèles doivent avoir le même vecteur de poids"
 
 msgid "models must have identical clustering"
 msgstr ""
 
 msgid "argument must be the result of a coxph or coxme fit"
-msgstr ""
+msgstr "l'argument doit être le résultat d'un ajustement coxph ou coxme"
 
 msgid "there are no score residuals for a Null model"
-msgstr ""
+msgstr "il n'y a pas de residuals du score pour un modèle Null"
 
 msgid "function not defined for models with tt() terms"
-msgstr ""
+msgstr "fonction non définie pour les modèles avec tt() terms"
 
 msgid "Unrecognized transform"
-msgstr ""
+msgstr "Transformation non reconnue"
 
 msgid "invalid variable requested"
-msgstr ""
+msgstr "demande de variable incorrecte"
 
 msgid "Must have an X variable"
-msgstr ""
+msgstr "Doit avoir une varable X"
 
 msgid "Invalid pcols or pattr arg"
-msgstr ""
+msgstr "Argument incorrect pcols ou pattr"
 
 msgid "Only one sparse penalty term allowed"
-msgstr ""
+msgstr "Un seul terme de pénalité sparse est autorisé"
 
 msgid "pcols and assign arguments disagree"
-msgstr ""
+msgstr "pcols et les arguments assign sont contradictoires"
 
 msgid "Sparse term must be single column"
-msgstr ""
+msgstr "le terme Sparse doit être une colonne unique"
 
 msgid "Incorrect length in coxlist1"
-msgstr ""
+msgstr "longueur Incorrecte dans coxlist1"
 
 msgid "Length error in coxlist2"
-msgstr ""
+msgstr "longueur erronée dans coxlist2"
 
 msgid "not matched"
-msgstr ""
+msgstr "pas de correspondance"
 
 msgid "Inner loop failed to coverge for iterations"
-msgstr ""
+msgstr "Echec de la boucle interne qui n'a pas convergé au nombre d'itérations"
 
 msgid "Argument %s not matched"
 msgstr "L'argument %s ne correspond pas"
@@ -548,46 +550,46 @@ msgid "control argument must be a list"
 msgstr "l'argument de contrôle doit être une liste"
 
 msgid "statedata must be a data frame"
-msgstr ""
+msgstr "statedata doit être un data frame"
 
 msgid "statedata data frame must contain a 'state' variable"
-msgstr ""
+msgstr "le data frame statedata doit contenir une variable 'state'"
 
 msgid "response must be a survival object"
-msgstr ""
+msgstr "la réponse doit être un objet survival"
 
 msgid "formula is a list but the response is not multi-state"
-msgstr ""
+msgstr "la formule est une liste mais la réponse n'est pas multi-états"
 
 msgid "multi-state models do not currently support frailty terms"
-msgstr ""
+msgstr "les modèles multi-états ne prennent pas en charge actuellement les termes frailty"
 
 msgid "multi-state models do not currently support pspline terms"
-msgstr ""
+msgstr "les modèles multi-états ne prennent pas en charge actuellement les termes pspline"
 
 msgid "multi-state models do not currently support ridge penalties"
-msgstr ""
+msgstr "les modèles multi-états ne prennent pas en charge actuellement les pénalités ridge"
 
 msgid "multiple frailty terms are not supported"
-msgstr ""
+msgstr "les termes multiples frailty ne sont pas pris en charge"
 
 msgid "a variable appears on both the left and right sides of the formula"
-msgstr ""
+msgstr "une variable apparaît simultanément de chaque côté de la formule"
 
 msgid "the tt() transform is not implemented for multi-state models"
-msgstr ""
+msgstr "la transformation tt() n'est pas implémentée pour les modèles multi-états"
 
 msgid "The tt argument must contain function or list of functions"
-msgstr ""
+msgstr "L'argument tt doit contenir une fonction ou une liste de fonctions"
 
 msgid "Wrong length for tt argument"
-msgstr ""
+msgstr "Longueur incorrecte de l'argument tt"
 
 msgid "The tt argument must contain a function or list of functions"
-msgstr ""
+msgstr "L'argument tt doit contenir une fonction ou une liste de fonctions"
 
 msgid "robust must be TRUE/FALSE"
-msgstr ""
+msgstr "robust doit valoir TRUE / FALSE"
 
 msgid "cluster specified with robust=FALSE, cluster ignored"
 msgstr ""
@@ -617,7 +619,7 @@ msgid "coefficients and shared baselines'"
 msgstr ""
 
 msgid "vignette"
-msgstr ""
+msgstr "vignette"
 
 msgid "all observations deleted due to missing values"
 msgstr ""
@@ -2060,16 +2062,16 @@ msgid "tdc update does not match prior factor:"
 msgstr ""
 
 msgid "invalid increment for cumtdc or cumevent"
-msgstr ""
+msgstr "incrément incorrect pour cumtdc ou cumevent"
 
 msgid "attempt to update an event variable with a different type"
-msgstr ""
+msgstr "impossible de mettre à jour une variable d'événement avec un type différent"
 
 msgid "attemp to update an event variable and levels do not match"
-msgstr ""
+msgstr "impossible de mettre à jour une variable d'événement et les niveaux ne correspondent pas"
 
 msgid "invalid value for a status variable"
-msgstr ""
+msgstr "valeur incorrecte pour une variable d'état"
 
 msgid "into a cumtdc"
 msgstr "dans un cumtdc"
@@ -2081,7 +2083,7 @@ msgid "cumtdc initial value must be numeric"
 msgstr "la valeur initiale de cumtdc doit être numérique"
 
 msgid "data and starting value do not agree on data type"
-msgstr ""
+msgstr "le type de données ne permet pas d'utiliser ces données et la valeur de départ"
 
 msgid "length mismatch"
 msgstr "longueurs différentes"
@@ -2096,10 +2098,10 @@ msgid "vcov method not applicable for survfit objects"
 msgstr "la méthode vcov ne s'applique pas aux objets survfit"
 
 msgid "confint method not defined for survfit objects,"
-msgstr ""
+msgstr "la méthode confint ne s'applique pas aux objets survfit,"
 
 msgid "use quantile for confidence intervals of the median survival"
-msgstr ""
+msgstr "utiliser quantile pour les intervalles de confiance du survival médian"
 
 msgid "invalid variable type"
 msgstr "type incorrect de variable"
@@ -2111,16 +2113,16 @@ msgid "a fit argument is required"
 msgstr "un argument d'ajustement est nécessaire"
 
 msgid "the fit does not have a terms structure"
-msgstr ""
+msgstr "L'ajustement n'est pas composé de termes"
 
 msgid "a term argument is required"
 msgstr "un argument term est nécessaire"
 
 msgid "a numeric term must be an integer between 1 and max terms in the fit"
-msgstr ""
+msgstr "un terme numérique doit être un entier entre 1 et le maximum de termes dans l'ajustement"
 
 msgid "the term must be a formula or integer"
-msgstr ""
+msgstr "le terme doit être une formule ou un entier"
 
 msgid "variable"
 msgstr "variable"
@@ -2129,7 +2131,7 @@ msgid "not found in the formula"
 msgstr "non trouvé dans la formule"
 
 msgid "continuous variables require the levels argument"
-msgstr ""
+msgstr "les variables continues nécessitent l'argument des niveaux"
 
 msgid "levels list requires named elements"
 msgstr "la liste des niveaux nécessite des éléments nommés"
@@ -2147,7 +2149,7 @@ msgid "matrix column names do no match the variable list"
 msgstr "le nom des colonnes de la matrice ne correspond pas à la liste des variables"
 
 msgid "multicolumn levels matrix requires column names"
-msgstr ""
+msgstr "la matrice de niveaux multicolonne doit avoir des noms de colonnes"
 
 msgid "levels matrix has duplicated rows"
 msgstr "la matrice des niveaux a des lignes en double"
