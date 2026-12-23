@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-23 04:30+0000\n"
+"PO-Revision-Date: 2026-12-23 11:45+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -302,7 +302,7 @@ msgid "not all models have the same structure of baseline hazards"
 msgstr ""
 
 msgid "models must be in increasing order of complexity"
-msgstr ""
+msgstr "les modèles doivent être dans l'ordre de complexité croissante"
 
 msgid "model"
 msgstr "modèle"
@@ -314,16 +314,16 @@ msgid "all models must have the same response"
 msgstr "tous les modèles doivent avoir la même réponse"
 
 msgid "Some fit objects deleted because response differs from the first model"
-msgstr ""
+msgstr "Certains objets d'ajustement ont été supprimés car leur réponse était différente de celle du premier modèle"
 
 msgid "The first model has a different response from the rest"
-msgstr ""
+msgstr "Les premier modèle a une réponse différente de celle des autres"
 
 msgid "need terms object"
 msgstr ""
 
 msgid "argument is not really a model matrix"
-msgstr ""
+msgstr "l'argument n'est pas réellement une matrice de modèle"
 
 msgid "terms argument is not a terms object"
 msgstr ""
@@ -332,19 +332,19 @@ msgid "the basehaz function is not implemented for multi-state models"
 msgstr ""
 
 msgid "must be a coxph object"
-msgstr ""
+msgstr "doit être un objet coxph"
 
 msgid "fit must be a coxph object"
-msgstr ""
+msgstr "l'ajustement doit être un objet coxph"
 
 msgid "response must be a Surv object"
-msgstr ""
+msgstr "la réponse doit être un objet Surv"
 
 msgid "response must be right censored"
 msgstr ""
 
 msgid "invalid value for timefix option"
-msgstr ""
+msgstr "valeur incorrecte de l'option timefix"
 
 msgid "weights must be numeric"
 msgstr "les poids doivent être numériques"
@@ -377,25 +377,25 @@ msgid "`robust' not implemented for stratified analysis."
 msgstr ""
 
 msgid "method ("
-msgstr ""
+msgstr "la méthode ("
 
 msgid ") requires 'stratum'"
-msgstr ""
+msgstr ") nécessite 'stratum'"
 
 msgid "cohort.size and stratum do not match"
-msgstr ""
+msgstr "cohort.size et stratum ne correspondent pas"
 
 msgid "stratum levels and names(cohort.size) do not agree"
-msgstr ""
+msgstr "discordance entre les niveaux de stratum et names(cohort.size)"
 
 msgid "`robust' ignored for  method ("
-msgstr ""
+msgstr "`robust' ignoré pour la méthode ("
 
 msgid ")"
-msgstr ""
+msgstr ")"
 
 msgid "'stratum' ignored for method ("
-msgstr ""
+msgstr "'stratum' ignoré pour la méthode ("
 
 msgid "cohort size must be a scalar for unstratified analysis"
 msgstr ""
@@ -443,22 +443,22 @@ msgid "ymax must be a single number"
 msgstr ""
 
 msgid "the reverse argument must be TRUE/FALSE"
-msgstr ""
+msgstr "l'argument reverse doit valoir TRUE / FALSE"
 
 msgid "ymin must be numeric"
-msgstr ""
+msgstr "ymin doit être numérique"
 
 msgid "ymax must be numeric"
-msgstr ""
+msgstr "ymax doit être numérique"
 
 msgid "x and y are not the same length"
-msgstr ""
+msgstr "x et y n'ont pas la même longueur"
 
 msgid "y and strata are not the same length"
-msgstr ""
+msgstr "y et strata n'ont pas la même longueur"
 
 msgid "y and weights are not the same length"
-msgstr ""
+msgstr "y et les poids n'ont pas la même longueur"
 
 msgid "concordance not defined for a multi-state outcome"
 msgstr ""
