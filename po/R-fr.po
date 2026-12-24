@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-24 03:03+0000\n"
+"PO-Revision-Date: 2026-12-24 14:22+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -466,7 +466,7 @@ msgid "concordance not defined for a multi-state outcome"
 msgstr ""
 
 msgid "left or interval censored data is not supported"
-msgstr ""
+msgstr "les données censurées à gauche ou les intervalles, ne sont pas prises en charge"
 
 msgid "multiple state survival is not supported"
 msgstr "survival multi-états n'est pas pris en charge"
@@ -595,10 +595,10 @@ msgid "cluster specified with robust=FALSE, cluster ignored"
 msgstr ""
 
 msgid "one of cluster or id is needed"
-msgstr ""
+msgstr "un cluster ou un identifiant est obligatoire"
 
 msgid "an id statement is required for multi-state models"
-msgstr ""
+msgstr "une déclaration d'identifiant est nécessaire pour les modèles multi-états"
 
 msgid "all observations deleted due to missing"
 msgstr "toutes les observations supprimées à cause de l'ensemble des données absentes"
@@ -640,7 +640,7 @@ msgid "initial values lead to overflow or underflow of the exp function"
 msgstr "les valeurs initiales conduisent à un débordement par le haut ou par le bas de la fonction exp"
 
 msgid "the robust variance is not defined for a penalized model, option ignored"
-msgstr ""
+msgstr "la variance robuste n'est pas définie pour un modèle pénalisé, l'option est ignorée"
 
 msgid "Penalty terms cannot be in an interaction"
 msgstr "Les termes de pénalité ne peuvent pas être dans une interaction"
@@ -652,70 +652,70 @@ msgid "'model=TRUE' not supported for models with tt terms"
 msgstr ""
 
 msgid "Invalid value for iterations"
-msgstr ""
+msgstr "valeur incorrecte pour les itérations"
 
 msgid "Invalid convergence criteria"
-msgstr ""
+msgstr "critère incorrect de convergence"
 
 msgid "invalid value for toler.chol"
-msgstr ""
+msgstr "valeur incorrecte pour toler.chol"
 
 msgid "eps must be > 0"
-msgstr ""
+msgstr "eps doit être > 0"
 
 msgid "For numerical accuracy, tolerance should be < eps"
-msgstr ""
+msgstr "Dans le cas d'une précision numérique, la tolérance doit être < eps"
 
 msgid "The toler.inf setting must be >0"
-msgstr ""
+msgstr "Le paramètre toler.inf doit être >0"
 
 msgid "timefix must be TRUE or FALSE"
-msgstr ""
+msgstr "timefix doit valoir TRUE ou FALSE"
 
 msgid "invalid value for outer.max"
-msgstr ""
+msgstr "valeur incorrecte de outer.max"
 
 msgid "Detailed output is not available for the"
 msgstr ""
 
 msgid "method"
-msgstr ""
+msgstr "méthode"
 
 msgid "invalid terms component of object"
-msgstr ""
+msgstr "le composant terms est incorrect pour l'objet"
 
 msgid "one or more coefficients may be infinite"
-msgstr ""
+msgstr "un ou plusieurs coefficients sont éventuellement infinis"
 
 msgid "; coefficient may be infinite."
-msgstr ""
+msgstr "; il est possible que le coefficient soit infini."
 
 msgid "invalid terms component of fit"
-msgstr ""
+msgstr "composant incorrect d'ajustement terms"
 
 msgid "Argument lengths do not match"
-msgstr ""
+msgstr "la longueur des argumenbts ne correspond pas"
 
 msgid "First argument must be a square matrix"
-msgstr ""
+msgstr "Le premier argument doit être une matrice carrée"
 
 msgid "infinite argument in coxph.wtest"
-msgstr ""
+msgstr "argument infini dans coxph.wtest"
 
 msgid "failure in drop.specials function"
-msgstr ""
+msgstr "échec dans la fonction drop.specials"
 
 msgid "Distribution not found"
-msgstr ""
+msgstr "Distribution non trouvée"
 
 msgid "Fine-Gray model requires a multi-state survival"
 msgstr ""
 
 msgid "survival time has only a single state"
-msgstr ""
+msgstr "le temps de survie n'a qu'un seul état"
 
 msgid "a cluster() term is not valid"
-msgstr ""
+msgstr "un terme cluster() est incorrect"
 
 msgid "(start, stop] data requires a subject id"
 msgstr ""
