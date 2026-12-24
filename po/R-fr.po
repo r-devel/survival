@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-24 20:23+0000\n"
+"PO-Revision-Date: 2026-12-24 21:40+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -1873,103 +1873,103 @@ msgid "multi-state survival is not supported"
 msgstr ""
 
 msgid ": distribution not found"
-msgstr ""
+msgstr ": distribution non trouvée"
 
 msgid "Invalid distribution object"
-msgstr ""
+msgstr "Objet incorrect de distribution"
 
 msgid "Invalid survival times for this distribution"
-msgstr ""
+msgstr "temps de survie incorrects pour cette distribution"
 
 msgid "has a fixed scale, user specified value ignored"
-msgstr ""
+msgstr "l'échelle est fixe, la valeur fournie par l'utilisateur est ignorée"
 
 msgid "distribution has no optional parameters"
-msgstr ""
+msgstr "la distribution n'a pas de paramètre optionnel"
 
 msgid "Default parameters must be a numeric vector"
-msgstr ""
+msgstr "Les paramètres par défaut doivent être un vecteur numérique"
 
 msgid "Invalid parameter names"
-msgstr ""
+msgstr "Noms de paramètres incorrects"
 
 msgid "Invalid scale value"
-msgstr ""
+msgstr "Valeur incorrecte de l'échelle"
 
 msgid "The scale argument is not valid with multiple strata"
-msgstr ""
+msgstr "L'argument scale n'est pas autorisé avec des strata multiples"
 
 msgid "survreg does not support frailty terms"
-msgstr ""
+msgstr "survreg ne prend pas en charge les termes frailty"
 
 msgid "Degrees of freedom must be >=3"
-msgstr ""
+msgstr "Le nombre de degrés de liberté doit être >=3"
 
 msgid "Missing density function in the definition of the distribution"
-msgstr ""
+msgstr "fonction de densité absente dans la définition de la distribution"
 
 msgid "initial iteration failed (use starting estimates?)"
-msgstr ""
+msgstr "échec dans l'itération initiale (utiliser les estimations du début ?)"
 
 msgid "Wrong length for initial parameters"
-msgstr ""
+msgstr "Longueur incorrecte des paramètres initaux"
 
 msgid "Must specify at least one interval"
-msgstr ""
+msgstr "Spécifier au moins un intervalle"
 
 msgid "Number of labels must equal number of intervals"
-msgstr ""
+msgstr "Le nombre de libellés doit être égal au nombre d'intervallles"
 
 msgid "breaks must be given in ascending order and contain no NA's"
-msgstr ""
+msgstr "les ruptures doivent être présentées dans l'ordre croissant et ne pas contenir de NA"
 
 msgid "Number of labels must be 1 less than number of break points"
-msgstr ""
+msgstr "Le nombre de libellés doit être égal au nombre de points de rupture moins 1"
 
 msgid "the data1, data2, and id arguments are required"
-msgstr ""
+msgstr "les arguments data1, data2, et id sont nécessaires"
 
 msgid "data1 must be a data frame"
-msgstr ""
+msgstr "data1 doit être un data frame"
 
 msgid "unrecognized option(s):"
-msgstr ""
+msgstr "option(s) non reconnue(s) :"
 
 msgid "idname option must be a valid variable name"
-msgstr ""
+msgstr "l'option idname doit être un nom de variable correct"
 
 msgid "tstart option must be NULL or a valid variable name"
-msgstr ""
+msgstr "l'option tstart doit valoir NULL ou un nom de variable correct"
 
 msgid "tstop option must be a valid variable name"
-msgstr ""
+msgstr "l'option tstop doit être un nom de variable correct"
 
 msgid "delay option must be a number >= 0"
-msgstr ""
+msgstr "l'option delay doit être un nombre >= 0"
 
 msgid "na.rm option must be TRUE or FALSE"
-msgstr ""
+msgstr "l'option na.rm doit valoir TRUE ou FALSE"
 
 msgid "tdcstart must be a single value"
-msgstr ""
+msgstr "tdcstart doit être une seule valeur"
 
 msgid "tmerge object has been modified, size"
-msgstr ""
+msgstr "l'objet tmerge a été modifié, taille"
 
 msgid "tmerge object has been modified, missing variables"
-msgstr ""
+msgstr "l'objet tmerge a été modifié, il manque des variables"
 
 msgid "event variable"
-msgstr ""
+msgstr "événement variable"
 
 msgid "no longer matches it's original class"
-msgstr ""
+msgstr "ne correspond plus à sa classe originale"
 
 msgid "has a new first level"
-msgstr ""
+msgstr "nouveau premier niveau"
 
 msgid "is of an invalid class"
-msgstr ""
+msgstr "classe incorrecte"
 
 msgid "options must be a list"
 msgstr "les options doivent être une liste"
@@ -2005,7 +2005,7 @@ msgid "not a recognized type"
 msgstr "type non reconnu"
 
 msgid "on the first call 'id' must be a single variable name"
-msgstr ""
+msgstr "pour le premier appel, 'id' doit être un seul nom de variable"
 
 msgid "overwriting data1 variables"
 msgstr "redéfinition des variables data1"
@@ -2014,16 +2014,16 @@ msgid "id variable not found in data1"
 msgstr "variable id non trouvée dans data1"
 
 msgid "for the first call (that establishes the time range) data1 must have no duplicate identifiers"
-msgstr ""
+msgstr "pour le premier appel (servant à établir l'intervalle de temps) data1 doit avoir aucun identifiant en double"
 
 msgid "neither a tstop argument nor an initial event argument was found"
-msgstr ""
+msgstr "argument tstop ou événemernt initial non trouvés"
 
 msgid "setting the range, and data2 has id values not in data1"
-msgstr ""
+msgstr "définition de l'intervalle et data2 a des valeurs d'id qui ne sont pas dans data1"
 
 msgid "setting the range, and data1 has id values not in data2"
-msgstr ""
+msgstr "définition de l'intervalle et data1 a des valeurs d'id qui ne sont pas dans data2"
 
 msgid "missing time value, when that variable defines the span"
 msgstr "valeur temporelle absente, lorsque cette variable définit l'étendue"
