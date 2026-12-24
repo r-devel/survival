@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-24 19:39+0000\n"
+"PO-Revision-Date: 2026-12-24 20:23+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -850,13 +850,13 @@ msgid "Invalid rate table"
 msgstr "table incorrecte des taux"
 
 msgid "Argument '"
-msgstr ""
+msgstr "L'argument '"
 
 msgid "' needed by the ratetable was not found in the data"
-msgstr ""
+msgstr "' nécessaire à la table des taux n'a pas été trouvé dans les données"
 
 msgid "A ratetable argument appears twice in the data"
-msgstr ""
+msgstr "L'argument ratetable apparaît deux fois dans les données"
 
 msgid "Data has a date type variable, but the reference"
 msgstr ""
@@ -1972,31 +1972,31 @@ msgid "is of an invalid class"
 msgstr ""
 
 msgid "options must be a list"
-msgstr ""
+msgstr "les options doivent être une liste"
 
 msgid "two data sets are required"
-msgstr ""
+msgstr "deux ensembles de données sont nécessaires"
 
 msgid "id variable not found in data2"
-msgstr ""
+msgstr "variable id non trouvée dans data2"
 
 msgid "id variable cannot have missing values"
-msgstr ""
+msgstr "la variable id ne peut pas avoir de valeurs absentes"
 
 msgid "tstop and id must be the same length"
-msgstr ""
+msgstr "tstop et id doivent avoir la même longueur"
 
 msgid "tstart and id must be the same length"
-msgstr ""
+msgstr "tstart et id doivent avoir la même longueur"
 
 msgid "tstart must be < tstop"
-msgstr ""
+msgstr "tstart doit être < tstop"
 
 msgid "tstart and tstop arguments only apply to the first call"
-msgstr ""
+msgstr "les arguments tstart et tstop ne s'appliquent qu'au premier appel"
 
 msgid "all additional argments must have a name"
-msgstr ""
+msgstr "tous les argments supplémentaires doivent avoir un nom"
 
 msgid "argument(s)"
 msgstr "argument(s)"
@@ -2008,10 +2008,10 @@ msgid "on the first call 'id' must be a single variable name"
 msgstr ""
 
 msgid "overwriting data1 variables"
-msgstr ""
+msgstr "redéfinition des variables data1"
 
 msgid "id variable not found in data1"
-msgstr ""
+msgstr "variable id non trouvée dans data1"
 
 msgid "for the first call (that establishes the time range) data1 must have no duplicate identifiers"
 msgstr ""
@@ -2026,16 +2026,16 @@ msgid "setting the range, and data1 has id values not in data2"
 msgstr ""
 
 msgid "missing time value, when that variable defines the span"
-msgstr ""
+msgstr "valeur temporelle absente, lorsque cette variable définit l'étendue"
 
 msgid "found an ending time of"
-msgstr ""
+msgstr "heure de fin trouvée à"
 
 msgid ", the default starting time of 0 is invalid"
-msgstr ""
+msgstr ", l'heure du début par défaut à 0 est incorrecte"
 
 msgid "first call has created overlapping or duplicated time intervals"
-msgstr ""
+msgstr "le premier appel a créé un recouvrement ou a dupliqué des intervalles de temps"
 
 msgid "argument"
 msgstr "argument"
