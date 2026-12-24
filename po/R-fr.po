@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-24 14:22+0000\n"
+"PO-Revision-Date: 2026-12-24 19:39+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -592,7 +592,7 @@ msgid "robust must be TRUE/FALSE"
 msgstr "robust doit valoir TRUE / FALSE"
 
 msgid "cluster specified with robust=FALSE, cluster ignored"
-msgstr ""
+msgstr "cluster spécifié quand robust=FALSE, le cluster est ignoré"
 
 msgid "one of cluster or id is needed"
 msgstr "un cluster ou un identifiant est obligatoire"
@@ -676,7 +676,7 @@ msgid "invalid value for outer.max"
 msgstr "valeur incorrecte de outer.max"
 
 msgid "Detailed output is not available for the"
-msgstr ""
+msgstr "La sortie détaillée n'est pas disponible pour la"
 
 msgid "method"
 msgstr "méthode"
@@ -709,7 +709,7 @@ msgid "Distribution not found"
 msgstr "Distribution non trouvée"
 
 msgid "Fine-Gray model requires a multi-state survival"
-msgstr ""
+msgstr "le modèle Fine-Gray nécessite une survie multi-états"
 
 msgid "survival time has only a single state"
 msgstr "le temps de survie n'a qu'un seul état"
@@ -718,136 +718,136 @@ msgid "a cluster() term is not valid"
 msgstr "un terme cluster() est incorrect"
 
 msgid "(start, stop] data requires a subject id"
-msgstr ""
+msgstr "les données (start, stop) nécessitent un identifiant de sujet"
 
 msgid "a subject has a transition before their last time point"
-msgstr ""
+msgstr "un sujet possède une transition avant son dernier point temporel"
 
 msgid "a subject has gaps in time"
-msgstr ""
+msgstr "un sujet possède des trous dans le temps"
 
 msgid "etype argument has a state that is not in the data"
-msgstr ""
+msgstr "l'argument etype possède un état qui n'est pas dans les données"
 
 msgid "only the first endpoint was used"
-msgstr ""
+msgstr "seul le premier point d'accès a été utilisé"
 
 msgid "Function '"
-msgstr ""
+msgstr "Fonction '"
 
 msgid "' not found"
-msgstr ""
+msgstr "' non trouvée"
 
 msgid "Length mismatch for x and y"
-msgstr ""
+msgstr "les longueurs ne correspondent pas pour x et y"
 
 msgid "Ties for max(y), I surrender"
 msgstr ""
 
 msgid "Cannot give both a df and theta argument"
-msgstr ""
+msgstr "les arguments df et theta ne peuvent pas être utilisés simultanément"
 
 msgid "Method = df but no df argument"
-msgstr ""
+msgstr "La méthode est df mais il n'y a pas d'argument df"
 
 msgid "Method= fixed but no theta argument"
-msgstr ""
+msgstr "Method= fixed mais il n'y a pas d'argument theta"
 
 msgid "Method is not df, but have a df argument"
-msgstr ""
+msgstr "La méthode n'est pas df mais un argument df est présent"
 
 msgid "Method is not 'fixed', but have a theta argument"
-msgstr ""
+msgstr "La méthode n'est pas 'fixed', mais un argument theta est présent"
 
 msgid "Cannot have df <3 for the t-frailty"
-msgstr ""
+msgstr "Il n'est pas possible d'avoir df <3 pour t-frailty"
 
 msgid "id statement is required"
-msgstr ""
+msgstr "il est nécessaire de déclarer id"
 
 msgid "id and/or time cannot be missing"
-msgstr ""
+msgstr "id et (ou) time doivent être présents"
 
 msgid "duplicated time for an id"
-msgstr ""
+msgstr "time en doubon pour un id"
 
 msgid "everyone or no one should have an initial state"
-msgstr ""
+msgstr "l'état initial doit être partout ou pour aucun"
 
 msgid "the data argument is required"
-msgstr ""
+msgstr "l'argument des données est nécessaire"
 
 msgid "the id argument is required"
-msgstr ""
+msgstr "l'argument de l'identifiant est nécessaire"
 
 msgid "response cannot be of counting process type"
-msgstr ""
+msgstr "la réponse ne peut pas être un type de processus de comptage"
 
 msgid "data does not appear to be timeline data"
-msgstr ""
+msgstr "les données ne semblent pas être des données temporelles"
 
 msgid "element of yname conflicts with an existing name in the data"
-msgstr ""
+msgstr "un élément de yname est en conflit avec un nom existant dans les données"
 
 msgid "wrong length for yname"
-msgstr ""
+msgstr "longueur incorrecte de yname"
 
 msgid "formula, data, and id arguments are required"
-msgstr ""
+msgstr "les arguments formule, données et identifiant sont nécessaires"
 
 msgid "not valid for interval censored or left censored data"
-msgstr ""
+msgstr "incorrect pour des données censurées par intervalle ou censurées à gauche"
 
 msgid "initial data is not in (time1, time2) form"
-msgstr ""
+msgstr "les données initiales ne sont pas de la forme (time1, time2)"
 
 msgid "id must be a simple variable name"
-msgstr ""
+msgstr "id doit être un nom de variable simple"
 
 msgid "conf.times must be numeric"
-msgstr ""
+msgstr "conf.times doit être numérique"
 
 msgid "invalid value for conf.int"
-msgstr ""
+msgstr "valeur incorrecte de conf.int"
 
 msgid "numeric cumhaz argument only applies to multi-state"
-msgstr ""
+msgstr "l'argument numérique cumhaz ne vaut que pour le multi-états"
 
 msgid "cumhaz argument is not integer"
-msgstr ""
+msgstr "l'argument cumhaz n'est pas un entier"
 
 msgid "subscript out of range"
-msgstr ""
+msgstr "l'indice est hors intervalle"
 
 msgid "survfit object does not contain a cumulative hazard"
-msgstr ""
+msgstr "l'objet survfit ne contient pas de risque cumulé"
 
 msgid "confidence intervals not available when cumprob=TRUE"
-msgstr ""
+msgstr "les intervalles de confiance ne sont pas disponibles quand cumprob=TRUE"
 
 msgid "survfitms object with no states dimension"
-msgstr ""
+msgstr "objet survfitms sans dimension d'états"
 
 msgid "cumprob contains an invalid numeric"
-msgstr ""
+msgstr "cumprob contient un numérique incorrect"
 
 msgid "object does not have standard errors, CI not possible"
-msgstr ""
+msgstr "l'objet n'a pas d'erreur standard, CI impossible"
 
 msgid "Invalid function argument"
-msgstr ""
+msgstr "argument incorrect de la fonction"
 
 msgid "Unrecognized function argument"
-msgstr ""
+msgstr "Argument non reconnu de la fonction"
 
 msgid "Invalid 'fun' argument"
-msgstr ""
+msgstr "argument 'fun' incorrect"
 
 msgid "Invalid value for mark.time"
-msgstr ""
+msgstr "valeur incorrecte de mark.time"
 
 msgid "Invalid rate table"
-msgstr ""
+msgstr "table incorrecte des taux"
 
 msgid "Argument '"
 msgstr ""
@@ -2041,25 +2041,25 @@ msgid "argument"
 msgstr "argument"
 
 msgid "is not the same length as id"
-msgstr ""
+msgstr "n'a pas la même longueur que l'identifiant"
 
 msgid "attempt to turn event variable"
-msgstr ""
+msgstr "tentative pour transformer la variable d'événement"
 
 msgid "into a tdc"
-msgstr ""
+msgstr "en un remplacement tdc"
 
 msgid "replacement of variable '"
-msgstr ""
+msgstr "de la variable '"
 
 msgid "default tdc value must be of length 1"
-msgstr ""
+msgstr "la valeur par défaut de tdc doit avoir pour longueur 1"
 
 msgid "tdc update does not match prior variable type:"
-msgstr ""
+msgstr "la mise à jour de tdc ne correspond pas au type de la variable prior :"
 
 msgid "tdc update does not match prior factor:"
-msgstr ""
+msgstr "la mise à jour de tdc ne correspond pas au facteur prior :"
 
 msgid "invalid increment for cumtdc or cumevent"
 msgstr "incrément incorrect pour cumtdc ou cumevent"
