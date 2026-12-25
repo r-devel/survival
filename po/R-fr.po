@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-24 21:40+0000\n"
+"PO-Revision-Date: 2026-12-25 13:06+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -649,7 +649,7 @@ msgid "Unknown method to ties"
 msgstr ""
 
 msgid "'model=TRUE' not supported for models with tt terms"
-msgstr ""
+msgstr "'model=TRUE' n'est pas pris en charge quand le modèle contient des termes tt"
 
 msgid "Invalid value for iterations"
 msgstr "valeur incorrecte pour les itérations"
@@ -859,115 +859,115 @@ msgid "A ratetable argument appears twice in the data"
 msgstr "L'argument ratetable apparaît deux fois dans les données"
 
 msgid "Data has a date type variable, but the reference"
-msgstr ""
+msgstr "Les données possèdent une variable de type date, mais la référence"
 
 msgid "ratetable is not a date variable:"
-msgstr ""
+msgstr "ratetable n'est pas une variable de date :"
 
 msgid "for this ratetable,"
-msgstr ""
+msgstr "pour cette ratetable,"
 
 msgid "must be a continuous variable"
-msgstr ""
+msgstr "doit être une variable continue"
 
 msgid "Levels do not match for ratetable() variable"
-msgstr ""
+msgstr "Les niveaux ne correspondent pas à la variable ratetable()"
 
 msgid "Non-unique ratetable match for variable"
-msgstr ""
+msgstr "la variable n'a pas de correspondance unique pour ratetable"
 
 msgid "The variable"
-msgstr ""
+msgstr "La variable"
 
 msgid "is out of range"
-msgstr ""
+msgstr "est hors intervalle"
 
 msgid "data set has no non-missing observations"
 msgstr ""
 
 msgid "The coxph call is missing a formula!"
-msgstr ""
+msgstr "Il manque une formule dans l'appel de coxph !"
 
 msgid "id1 argument is required"
-msgstr ""
+msgstr "l'argument id1 doit être fourni"
 
 msgid "id2 argument is required"
-msgstr ""
+msgstr "l'argument id2 doit être fourni"
 
 msgid "y1 argument is required"
-msgstr ""
+msgstr "l'argument y1 doit être fourni"
 
 msgid "y2 argument is required"
-msgstr ""
+msgstr "l'argument y2 doit être fourni"
 
 msgid "id1 and y1 have different lengths"
-msgstr ""
+msgstr "id1 et y1 ont des longueurs différentes"
 
 msgid "id2 and y2 have different lengths"
-msgstr ""
+msgstr "id2 et y2 ont des longueurs différentes"
 
 msgid "y1 and y2 must be sortable"
-msgstr ""
+msgstr "y1 et y2 doivent être triables"
 
 msgid "No valid entries in data set 2"
-msgstr ""
+msgstr "Entrées incorrectes dans l'ensemble de données 2"
 
 msgid "wrong length for Boundary.knots"
-msgstr ""
+msgstr "longueur incorrecte de Boundary.knots"
 
 msgid "invalid derivative array"
-msgstr ""
+msgstr "tableau dérivé incorrect"
 
 msgid "an element of the formula list is not a formula"
-msgstr ""
+msgstr "un élément de la liste des formules n'est pas une formule"
 
 msgid "all formulas must have a left and right side"
-msgstr ""
+msgstr "toutes les formules doivent avoir un membre gauche et un membre droit"
 
 msgid "option not recognized in a covariates formula:"
-msgstr ""
+msgstr "option incorrecte dans une formule des covariables :"
 
 msgid "termmatch failure 1"
-msgstr ""
+msgstr "échec termmatch 1"
 
 msgid "termmatch failure 2"
-msgstr ""
+msgstr "échec termmatch 2"
 
 msgid "the statedata data set must contain a variable 'state'"
-msgstr ""
+msgstr "l'ensemble de données statedata doit avoir une variable 'state'"
 
 msgid "statedata does not contain all the possible states:"
-msgstr ""
+msgstr "statedata ne contient pas tous les états possibles :"
 
 msgid "invalid state(s):"
-msgstr ""
+msgstr "état(s) incorrect(s) :"
 
 msgid "value(s) not found in statedata variable"
-msgstr ""
+msgstr "valeur(s) non trouvée(s) dans la variable statedata"
 
 msgid ":"
 msgstr ":"
 
 msgid "invalid numeric state"
-msgstr ""
+msgstr "état numérique incorrect"
 
 msgid "invalid term:"
-msgstr ""
+msgstr "terme incorrect :"
 
 msgid "hr parameter must be TRUE/FALSE"
-msgstr ""
+msgstr "le paramètre hr doit valoir TRUE / FALSE"
 
 msgid "Invalid variable requested"
-msgstr ""
+msgstr "variable incorrecte demandée"
 
 msgid "spline fit is singular, variable"
-msgstr ""
+msgstr "l'ajustement de spline est singulier, variable"
 
 msgid "skipped"
-msgstr ""
+msgstr "ignoré"
 
 msgid "The graphical argument 'type' is not allowed"
-msgstr ""
+msgstr "L'argument graphique 'type' n'est pas autorisé"
 
 msgid "the mark option is deprecated, use mark.time=TRUE along with pch for the character"
 msgstr ""
@@ -1834,43 +1834,43 @@ msgid "single index subscripts are not supported for a survfit objet with both d
 msgstr ""
 
 msgid "Transform function must be 1 to 1"
-msgstr ""
+msgstr "La fonction de transformation doit être de 1 à 1"
 
 msgid "Response must be right censored or (start, stop] data"
-msgstr ""
+msgstr "La réponse doit être censurée à droite ou être des données (start, stop] data"
 
 msgid "Can have only 1 cluster term"
-msgstr ""
+msgstr "Ne peut avoir qu'un seul terme de cluster"
 
 msgid "This function cannot deal with iteraction terms"
-msgstr ""
+msgstr "Cette fonction ne peut pas traiter les termes d'interaction"
 
 msgid "No continuous variables to modify"
-msgstr ""
+msgstr "Aucune variable continue à modifier"
 
 msgid "Invalid X matrix"
-msgstr ""
+msgstr "Matrice X incorrecte"
 
 msgid "Invalid scale"
-msgstr ""
+msgstr "Echelle incorrecte"
 
 msgid "Cannot have both a fixed scale and strata"
-msgstr ""
+msgstr "Impossible d'avoir simlultanément une échelle fixe et strata"
 
 msgid "Invalid strata variable"
-msgstr ""
+msgstr "variable incorrecte strata"
 
 msgid "Unrecognized distribution"
-msgstr ""
+msgstr "Distribution non reconnue"
 
 msgid "Density function returned an invalid matrix"
-msgstr ""
+msgstr "Matrice incorrecte rendue par la fonction de densité"
 
 msgid "start-stop type Surv objects are not supported"
-msgstr ""
+msgstr "les objets Surv de type start-stop ne sont pas pris en charge"
 
 msgid "multi-state survival is not supported"
-msgstr ""
+msgstr "la survie multi-états n'est pas prise en charge"
 
 msgid ": distribution not found"
 msgstr ": distribution non trouvée"
