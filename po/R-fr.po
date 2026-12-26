@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-26 17:28+0000\n"
+"PO-Revision-Date: 2026-12-27 07:09+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -1177,163 +1177,163 @@ msgid "quantiles are not a well defined quantity for multi-state models"
 msgstr ""
 
 msgid "invalid probability"
-msgstr ""
+msgstr "probabilité incorrecte"
 
 msgid "Invalid probability"
-msgstr ""
+msgstr "Probabilité incorrecte"
 
 msgid "Aguments do not all have the same length (arg"
-msgstr ""
+msgstr "Les arguments n'ont pas tous la même longueur (arg"
 
 msgid "This should never be called!"
-msgstr ""
+msgstr "Ceci ne doit jamais être appelé !"
 
 msgid "changing to an unrecognized na.action type"
-msgstr ""
+msgstr "changé en type na.action non reconnu"
 
 msgid "residuals are not available for the exact method"
-msgstr ""
+msgstr "les résidus ne sont pas disponibles pour la méthode exacte"
 
 msgid "Wrong length for 'collapse'"
-msgstr ""
+msgstr "Longueur incorrecte pour 'collapse'"
 
 msgid "'"
-msgstr ""
+msgstr "'"
 
 msgid "' residuals are not defined for a null model"
-msgstr ""
+msgstr "' résidus non définis pour un modèle nul"
 
 msgid "deviance residuals not supported for multi-state"
-msgstr ""
+msgstr "les résidus de déviance ne sont pas pris en charge pour le multi-états"
 
 msgid "collapse vector not the same length as the model frame"
-msgstr ""
+msgstr "le vecteur de repli n'a pas la même longueur que le frame du modèle"
 
 msgid "argument must be a survfit object"
-msgstr ""
+msgstr "l'argument doit être un objet survfit"
 
 msgid "residuals for interval-censored data are not available"
-msgstr ""
+msgstr "les résidus ne sont pas disponibles pour les données censurées par intervalle"
 
 msgid "residuals method for coxph survival curve not found"
-msgstr ""
+msgstr "méthode des résidus non trouvée pour la courbe de survie coxph"
 
 msgid "collapse must be TRUE/FALSE"
-msgstr ""
+msgstr "collapse doit valoir TRUE / FALSE"
 
 msgid "weighted must be TRUE/FALSE"
-msgstr ""
+msgstr "weighted doit valoir TRUE / FALSE"
 
 msgid "data.frame must be TRUE/FALSE"
-msgstr ""
+msgstr "data.frame doit valoir TRUE / FALSE"
 
 msgid "residuals not available for a subscripted survfit object"
-msgstr ""
+msgstr "les résidus ne sont pas disponibles pour un objet survfit indicé"
 
 msgid "the times argument is required"
-msgstr ""
+msgstr "l'argument times doit être fourni"
 
 msgid "times must be a numeric vector"
-msgstr ""
+msgstr "times doit être un vecteur numérique"
 
 msgid "Surv2 objects not supported"
-msgstr ""
+msgstr "les objets Surv2 ne sont pas pris en charge"
 
 msgid "invalid combination of options: collapse=TRUE and weighted=FALSE"
-msgstr ""
+msgstr "combinaison incorrecte des options : collapse=TRUE et weighted=FALSE"
 
 msgid "same id appears in multiple curves, cannot collapse"
-msgstr ""
+msgstr "le même identifiant apparaît dans plusieurs courbes, impossible de replier"
 
 msgid "error in residuals.survfit, non-matching states"
-msgstr ""
+msgstr "erreur dans residuals.survfit, les états ne correspondent pas"
 
 msgid "code for ctype=2 not yet completed, result is approximate"
-msgstr ""
+msgstr "le code pour ctype=2 n'est pas encore finalisé, le résultat est approximatif"
 
 msgid "residuals for survival curves from a multistate PH model are not yet a\nvailable"
-msgstr ""
+msgstr "les résidus ne sont pas encore disponibles pour les courbes de survie d'un modèle PH multi-états"
 
 msgid "argument must be a survfit object based on a coxph model"
-msgstr ""
+msgstr "l'argument doit être un objet survfit basé sur un modèle coxph"
 
 msgid "Residualss not available for sparse models"
-msgstr ""
+msgstr "Residualss n'est pas disponible pour les modèles sparse"
 
 msgid "Only one of df or theta can be specified"
-msgstr ""
+msgstr "Fournir une seule valeur : df ou theta"
 
 msgid "function defined only for coxph models"
-msgstr ""
+msgstr "fonction définie uniquement pour les modèles coxph"
 
 msgid "not defined for multi-state models"
-msgstr ""
+msgstr "non défini pour les modèles multi-états"
 
 msgid "cannot use newdata for a stratified model"
-msgstr ""
+msgstr "impossible d'utiliser newdata pour un modèle stratifié"
 
 msgid "cannot use newdata for a model with tt() terms"
-msgstr ""
+msgstr "impossible d'utiliser newdata pour un modèle avec des termes tt()"
 
 msgid "cannot use newdata for a penalized model"
-msgstr ""
+msgstr "impossible d'utiliser newdata pour un modèle pénalisé"
 
 msgid "invalid levels in istate"
-msgstr ""
+msgstr "niveaux incorrects dans istate"
 
 msgid "Interaction terms are not valid for this function"
-msgstr ""
+msgstr "Cette fonction n'accepte pas les termes d'interaction"
 
 msgid "Offset term ignored"
-msgstr ""
+msgstr "le terme de décalage est ignoré"
 
 msgid "there are subjects with multiple weights"
-msgstr ""
+msgstr "certains sujets ont plusieurs poids"
 
 msgid "function not defined for delayed entry or multistate data"
-msgstr ""
+msgstr "fonction non définie pour une entrée retardée ou des données multi-états"
 
 msgid "layout must be a numeric vector or matrix"
-msgstr ""
+msgstr "layout doit être un vecteur numérique ou une matrice"
 
 msgid "connect must be a square matrix"
-msgstr ""
+msgstr "connect doit être une matrice carrée"
 
 msgid "connect must have the state names as dimnames"
-msgstr ""
+msgstr "connect doit avoir le nom des états comme dimnames"
 
 msgid "layout coordinates must be between 0 and 1"
-msgstr ""
+msgstr "les coordonnées d'affichage doivent être entre 0 et 1"
 
 msgid "layout matrix should have one row per state"
-msgstr ""
+msgstr "la matrice de l'affichage doit avoir une ligne par état"
 
 msgid "non-integer number of states in layout argument"
-msgstr ""
+msgstr "le nombre d'états dans l'argument d'affichage n'est pas un entier"
 
 msgid "number of boxes != number of states"
-msgstr ""
+msgstr "le nombre de boîtes n'est pas égal au nombre d'états"
 
 msgid "all arguments must be the same length"
-msgstr ""
+msgstr "tous les arguments doivent avoir la même longueur"
 
 msgid "all arguments must be vectors"
-msgstr ""
+msgstr "tous les arguments doivent être des vecteurs"
 
 msgid "Penalized summary function can't be used for a null model"
-msgstr ""
+msgstr "La fonction de résumé pénalisé ne peut pas être utilisée pour un modèle nul"
 
 msgid "Argument is not a rate table"
-msgstr ""
+msgstr "L'argument n'est pas une table des taux"
 
 msgid "summary.survfit can only be used for survfit"
-msgstr ""
+msgstr "summary.survfit ne peut être utilisé que pour survfit"
 
 msgid "and survfit.coxph objects"
-msgstr ""
+msgstr "et les objets survfit.coxph"
 
 msgid "Truncation point for the mean time in state is < smallest survival"
-msgstr ""
+msgstr "Le point de troncature pour le temps moyen dans l'état est < à la plus petite survie"
 
 msgid "no values in times vector"
 msgstr "pas de valeur dans le vecteur des temps"
