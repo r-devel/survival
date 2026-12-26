@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-26 12:35+0000\n"
+"PO-Revision-Date: 2026-12-26 17:28+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -1336,454 +1336,454 @@ msgid "Truncation point for the mean time in state is < smallest survival"
 msgstr ""
 
 msgid "no values in times vector"
-msgstr ""
+msgstr "pas de valeur dans le vecteur des temps"
 
 msgid "times contains missing values"
-msgstr ""
+msgstr "les temps comportent des valeurs absentes"
 
 msgid "dosum must be TRUE/FALSE"
-msgstr ""
+msgstr "dosum doit valoir TRUE / FALSE"
 
 msgid "dosum=TRUE requires the times to be increasing"
-msgstr ""
+msgstr "dosum=TRUE nécessite que les temps soient dans l'ordre croissant"
 
 msgid "no points selected for one or more curves,"
-msgstr ""
+msgstr "pas de point sélectionné pour une ou plusieurs courbes,"
 
 msgid "data error (?) or consider using the extend argument"
-msgstr ""
+msgstr "erreur de donnée (?) ou utiliser l'argument d'extension"
 
 msgid "times contains missing or infinite values"
-msgstr ""
+msgstr "times contient des valeurs absentes ou infinies"
 
 msgid "Survreg failed."
-msgstr ""
+msgstr "échec dans Survreg."
 
 msgid "No summary provided"
-msgstr ""
+msgstr "Pas de résumé fourni"
 
 msgid "This model has zero rank --- no summary is provided"
-msgstr ""
+msgstr "Ce modèle a 0 rang --- pas de résumé fourni"
 
 msgid "left hand side of the formula  must be a numeric vector or a surival"
-msgstr ""
+msgstr "le membre gauche de la formule doit être un vecteur numérique ou de survie"
 
 msgid "Only one predictor variable allowed"
-msgstr ""
+msgstr "Une seule variable de prédiction est autorisée"
 
 msgid "Invalid survival type for concordance"
-msgstr ""
+msgstr "type de survie incorrect pour la concordance"
 
 msgid "a data frame is required"
-msgstr ""
+msgstr "fournir un data frame"
 
 msgid "either a formula or the end and event arguments are required"
-msgstr ""
+msgstr "fournir soit une formule, soit les arguments de fin et d'événement"
 
 msgid "'event' must be a variable name in the data set"
-msgstr ""
+msgstr "'event' doit être un nom de variable de l'ensemble de données"
 
 msgid "'end' must be a variable name in the data set"
-msgstr ""
+msgstr "'end' doit être un nom de variable de l'ensemble de données"
 
 msgid "'start' must be a variable name"
-msgstr ""
+msgstr "'start' doit être un nom de variable"
 
 msgid "invalid value for id"
-msgstr ""
+msgstr "valeur incorrecte de id"
 
 msgid "a data argument is required"
-msgstr ""
+msgstr "un argument de données est nécessaire"
 
 msgid "not valid for"
-msgstr ""
+msgstr "incorrect pour"
 
 msgid "type"
-msgstr ""
+msgstr "type"
 
 msgid "censored survival data"
-msgstr ""
+msgstr "données de survie censurées"
 
 msgid "the model must have a Surv or Surv2 object as the response"
-msgstr ""
+msgstr "le modèle doit avoir un objet Surv ou Surv2 comme réponse"
 
 msgid "cut must be a vector of finite numbers"
-msgstr ""
+msgstr "cut doit être un vecteur de nombres finis"
 
 msgid "an id statement is required"
-msgstr ""
+msgstr "une déclaration de id est nécessaire"
 
 msgid "'zero' parameter must be less than any observed times"
-msgstr ""
+msgstr "le paramètre 'zero' doit être inférieur à tous les temps observés"
 
 msgid "start time must be < stop time"
-msgstr ""
+msgstr "start time doit être < stop time"
 
 msgid "trouble making new names, left hand side not recognized"
-msgstr ""
+msgstr "problème dans l'élaboration des nouveaux noms, membre gauche non reconnu"
 
 msgid "episode must be a character string"
-msgstr ""
+msgstr "episode doit être une chaîne de caractères"
 
 msgid "added must be a character string"
-msgstr ""
+msgstr "added doit être une chaîne de caractères"
 
 msgid "Invalid coxlist1"
-msgstr ""
+msgstr "coxlist1 est incorrect"
 
 msgid "Cannot fit a model with no coefficients other than sparse ones"
-msgstr ""
+msgstr "Impossible d'ajuster un modèle avec des coefficients différents de sparse"
 
 msgid "an id argument is required"
-msgstr ""
+msgstr "un argument id est obligatoire"
 
 msgid "wrong length for id"
-msgstr ""
+msgstr "longueur incorrecte de id"
 
 msgid "wrong length for istate"
-msgstr ""
+msgstr "longueur incorrecte de istate"
 
 msgid "survcheck2 called with an invalid y argument"
-msgstr ""
+msgstr "survcheck2 appelé avec un argument y incorrect"
 
 msgid "id is required"
-msgstr ""
+msgstr "id est obligatoire"
 
 msgid "function does not handle cluster() terms"
-msgstr ""
+msgstr "la fonction ne gère pas les termes cluster()"
 
 msgid "the response must be a Surv object"
-msgstr ""
+msgstr "la réponse doit être un objet Surv"
 
 msgid "invalid survival type"
-msgstr ""
+msgstr "type incorrect de survie"
 
 msgid "response cannot have missing values"
-msgstr ""
+msgstr "la réponse ne peut pas comporter des valeurs absentes"
 
 msgid "left hand side not recognized"
-msgstr ""
+msgstr "le membre gauche n'est pas reconnu"
 
 msgid "The 'formula' argument is not a formula"
-msgstr ""
+msgstr "L'argument 'formula' n'est pas une formule"
 
 msgid "survdiff not defined for multi-state data"
-msgstr ""
+msgstr "survdiff n'est pas défini pour les données muli-états"
 
 msgid "survdiff not defined for counting process data"
-msgstr ""
+msgstr "survdiff n'est pas défini pour les données des processus de comptage"
 
 msgid "Right censored data only"
-msgstr ""
+msgstr "Données censurées à droite uniquement"
 
 msgid "Cannot have both an offset and groups"
-msgstr ""
+msgstr "Impossible d'avoir simultanément un décalage et des groupes"
 
 msgid "The offset must be a survival probability"
-msgstr ""
+msgstr "Le décalage doit être un probabilité de survie"
 
 msgid "No groups to test"
-msgstr ""
+msgstr "Pas de groupe à tester"
 
 msgid "Invalid y matrix"
-msgstr ""
+msgstr "Matrice y incorrecte"
 
 msgid "Data length mismatch"
-msgstr ""
+msgstr "La longueur des données ne correspond pas"
 
 msgid "There is only 1 group"
-msgstr ""
+msgstr "Il n'y a que 1 seul groupe"
 
 msgid "Data set has 0 rows"
-msgstr ""
+msgstr "Ensemble de données avec 0 ligne"
 
 msgid "se.fit value ignored"
-msgstr ""
+msgstr "valeur se.fit ignorée"
 
 msgid "weights ignored"
 msgstr "pondération ignorée"
 
 msgid "Survexp cannot have interaction terms"
-msgstr ""
+msgstr "Survexp ne peut pas avoir de termes d'interaction"
 
 msgid "Invalid time point requested"
-msgstr ""
+msgstr "Référence temporelle demandée incorrecte"
 
 msgid "Times must be in increasing order"
-msgstr ""
+msgstr "Times doit être fourni dans l'ordre croissant"
 
 msgid "either a times argument or a response is needed"
-msgstr ""
+msgstr "fournir obligatoirement un argument times ou une réponse"
 
 msgid "Illegal response value"
-msgstr ""
+msgstr "valeur incorrecte de la réponse"
 
 msgid "a response is required in the formula unless method='ederer'"
-msgstr ""
+msgstr "une réponse est nécessaire dans la formule sauf si method='ederer'"
 
 msgid "survexp not defined for multi-state coxph models"
-msgstr ""
+msgstr "survexp n'est pas défini pour les modèles coxph muti-états"
 
 msgid "for individual survival an observation time must be given"
-msgstr ""
+msgstr "pour les survies individuelles un temps d'observation doit être fourni"
 
 msgid "Can't use tcut variables in expected survival"
-msgstr ""
+msgstr "Impossible d'utiliser les variables tcut dans les survies attendues"
 
 msgid "x must be a matrix"
-msgstr ""
+msgstr "x doit être une matrice"
 
 msgid "x matrix does not match the rate table"
-msgstr ""
+msgstr "la matrice x ne correspond pas à la table des taux"
 
 msgid "Negative time point requested"
-msgstr ""
+msgstr "une référence temporelle négative a été demandée"
 
 msgid "Invalid value for death indicator"
-msgstr ""
+msgstr "valeur incorrecte de l'indicateur de décès"
 
 msgid "input is not a transition matrix"
-msgstr ""
+msgstr "l'entréee n'est pas une matrice de transition"
 
 msgid "deriv function called with 1x1 matrix"
-msgstr ""
+msgstr "fonction deriv appelée avec une matrice 1x1"
 
 msgid "not yet filled in"
-msgstr ""
+msgstr "pas encore rempli"
 
 msgid "cluster appears as both an argument and a model term"
-msgstr ""
+msgstr "cluster apparaît à la fois comme argument et comme terme de modèle"
 
 msgid "can not have two cluster terms"
-msgstr ""
+msgstr "impossible d'avoir deux termes de cluster"
 
 msgid "the etype argument is no longer supported, use a factor as the status variable"
-msgstr ""
+msgstr "l'argument etype n'est plus pris en charge, utiliser un facteur pour la variable d'état"
 
 msgid "time0 must be TRUE/FALSE"
-msgstr ""
+msgstr "time0 doit valoir TRUE / FALSE"
 
 msgid "unrecognized survival type"
-msgstr ""
+msgstr "type de survie non reconnu"
 
 msgid "[.survfit called on non-survfit object"
-msgstr ""
+msgstr "[.survfit appelé sur un objet autre que survfit"
 
 msgid "incorrect number of dimensions"
 msgstr "nombre incorrect de dimensions"
 
 msgid "invalid survfit object"
-msgstr ""
+msgstr "objet survfit incorrect"
 
 msgid "subscript out of bounds"
-msgstr ""
+msgstr "indice hors limites"
 
 msgid "strata"
-msgstr ""
+msgstr "strata"
 
 msgid "the survfit function requires a formula as its first argument"
-msgstr ""
+msgstr "la fonction survfit nécessite une formule comme premier argument"
 
 msgid "confidence intervals must be between 0 and 1"
-msgstr ""
+msgstr "les intervalles de confiance doivent être entre 0 et 1"
 
 msgid "invalid conf.int type"
-msgstr ""
+msgstr "type incorrect de conf.int"
 
 msgid "The survfit function can not process coxph models with a tt term"
-msgstr ""
+msgstr "La fonction survfit ne peut pas traiter les modèles coxph avec un terme tt"
 
 msgid "type argument ignored"
-msgstr ""
+msgstr "l'argument de type est ignoré"
 
 msgid "ctype must be 1 or 2"
-msgstr ""
+msgstr "ctype dit valoir 1 ou 2"
 
 msgid "stype must be 1 or 2"
-msgstr ""
+msgstr "stype doit valoir 1 ou 2"
 
 msgid "not able to create a curve for models that contain an interaction without the lower order effect"
-msgstr ""
+msgstr "impossible de créer une courbe pour les modèles contenant une interaction sans effet d'ordre inférieur"
 
 msgid "the `id' option supersedes `individual'"
-msgstr ""
+msgstr "l'option 'id' remplace 'individual'"
 
 msgid "the id option only makes sense with new data"
-msgstr ""
+msgstr "l'option id n'a de sens qu'avec des nouvelles données"
 
 msgid "Failed to reconstruct the original data set"
-msgstr ""
+msgstr "Echec dans la reconstruction de l'ensemble de données d'origine"
 
 msgid "Could not reconstruct the y vector"
-msgstr ""
+msgstr "Impossible de reconstruire le vecteur y"
 
 msgid "Cannot handle \""
-msgstr ""
+msgstr "Impossible de traiter le type \""
 
 msgid "\" type survival data"
-msgstr ""
+msgstr "\" des données de survie"
 
 msgid "start.time must be a single numeric value"
-msgstr ""
+msgstr "start.time doit être une seule valeur numérique"
 
 msgid "start.time argument has removed all endpoints"
-msgstr ""
+msgstr "l'argument start.time a supprimé tous les points d'accès"
 
 msgid "the model contains interactions; the default curve based on columm means of the X matrix is almost certainly not useful. Consider adding a newdata argument."
-msgstr ""
+msgstr "le modèle contient des interactions ; la courbe par défaut basée sur la moyenne des colonnesde la matrice X est certainement inutile. Essayez d'ajouter un argument newdata."
 
 msgid "Newdata cannot be used when a model has frailty terms"
-msgstr ""
+msgstr "Newdata ne peut pas être utilisé quand un modèle possède des termes frailty"
 
 msgid "newdata must be a data frame"
-msgstr ""
+msgstr "newdata doit être un data frame"
 
 msgid "Newdata argument must be a data frame"
-msgstr ""
+msgstr "L'argument newdata doit être un data frame"
 
 msgid "all rows of newdata have missing values"
-msgstr ""
+msgstr "toutes les lignes de newdata ont des valeurs absentes"
 
 msgid "New data set has strata levels not found in the original"
-msgstr ""
+msgstr "Le nouvel ensemble de données possède des niveaux de strata qui ne sont pas dans l'original"
 
 msgid "The newdata argument must be present when individual=TRUE"
-msgstr ""
+msgstr "L'argument newdata doit être présent quand individual=TRUE"
 
 msgid "id=NULL is an invalid argument"
-msgstr ""
+msgstr "id=NULL est un argument incorrect"
 
 msgid "Individual survival but no variables"
-msgstr ""
+msgstr "survie individuelle mais il n'y a pas de variable"
 
 msgid "Survival type of newdata does not match the fitted model"
-msgstr ""
+msgstr "Le type de survie de newdata ne correspond pas au modèle ajusté"
 
 msgid "Individual=TRUE is only valid for counting process data"
-msgstr ""
+msgstr "Individual=TRUE n'est correct que pour les données des processus de comptage"
 
 msgid "Models with strata by covariate interaction terms require newdata"
-msgstr ""
+msgstr "les modèles avec strata par termes d'interaction de covariables nécessitent newdata"
 
 msgid "newdata is required for multi-state models"
-msgstr ""
+msgstr "newdata est nécessaire pour les modèles multi-états"
 
 msgid "argument must be a coxphms object"
-msgstr ""
+msgstr "l'argument doit être un objet coxphms"
 
 msgid "multi-state survival requires a newdata argument"
-msgstr ""
+msgstr "la survie multi-états nécessite un argument newdata"
 
 msgid "using a covariate path is not supported for multi-state"
-msgstr ""
+msgstr "l'utilisation d'un chemin de covariable n'est pas prise en charge avec le multi-états"
 
 msgid "se.fit not yet implemented for multistate coxph models"
-msgstr ""
+msgstr "se.fit pas encore implémenté pour les modèles coxph multi-états"
 
 msgid "survfit method not yet available for a coxphms fit that has"
-msgstr ""
+msgstr "la méthode survfit n'est pas encore disponible pour un ajustement coxphms qui a"
 
 msgid "per-transition strata() terms"
-msgstr ""
+msgstr "terms strata() par transition"
 
 msgid "survfit for a multistate model with offset is untested"
-msgstr ""
+msgstr "survfit n'a pas été testé sur un modèle multi-états avec décalage"
 
 msgid "start.time has removed all observations"
-msgstr ""
+msgstr "start.time a supprimé toutes les observations"
 
 msgid "failed to rebuild the data set"
-msgstr ""
+msgstr "échec dans la reconstruction de l'ensemble de données"
 
 msgid "a newdata argument is required for multistate model predictions"
-msgstr ""
+msgstr "un argument newdata est nécessaire pour les prédictions du modèle multi-états"
 
 msgid "input must be a square matrix of survival curves"
-msgstr ""
+msgstr "l'entrée doit être une matrice carrée de courbes de survie"
 
 msgid "input must be a matrix of survival curves"
-msgstr ""
+msgstr "l'entrée doit être une matrice de courbes de survie"
 
 msgid "input must be a square matrix survival curves"
-msgstr ""
+msgstr "l'entrée doit être une matrice carrée de courbes de survie"
 
 msgid "input must have at least 2 transitions"
-msgstr ""
+msgstr "l'entrée doit avoir au moins 2 transitions"
 
 msgid "all curves must be the same type"
-msgstr ""
+msgstr "toutes les courbes doivent être du même type"
 
 msgid "all curves must be of the same dimension"
-msgstr ""
+msgstr "toutes les courbes doivent avoir la même dimension"
 
 msgid "multi-state curves are not a valid input"
-msgstr ""
+msgstr "entrée incorrecte avec des courbes multi-états"
 
 msgid "all curves must have a consistent start.time value"
-msgstr ""
+msgstr "toutes les courbes doivent avoir une valeur cohérente de start.time"
 
 msgid "curves have a larger start.time than the parameter, start.time parameter value was ignored"
-msgstr ""
+msgstr "les courbes ont un start.time supérieur au paramètre, le paramètre start.time a été ignoré"
 
 msgid "wrong number of rows for p0"
-msgstr ""
+msgstr "nombre incorrect de lignes dans p0"
 
 msgid "incorrect number of states in p0"
-msgstr ""
+msgstr "nombre incorrect d'états dans p0"
 
 msgid "invalid elements in p0"
-msgstr ""
+msgstr "éléments incorrects dans p0"
 
 msgid "function requires a survfit object"
-msgstr ""
+msgstr "la fonction nécessit un objet survfit"
 
 msgid "cannot have both an old-style 'type' argument and the stype/ctype arguments that replaced it"
-msgstr ""
+msgstr "impossible d'avoir un argument 'type' ancienne forme avec les arguments stype / ctype qui le remplacent"
 
 msgid "type argument must be character"
-msgstr ""
+msgstr "l'argument du type doit être caractère"
 
 msgid "invalid value for 'type'"
 msgstr "valeur incorrecte pour 'type'"
 
 msgid "only stype=1, ctype=1 implimented for multi-state data"
-msgstr ""
+msgstr "seul stype=1, ctype=1 est implémenté pour les données multi-états"
 
 msgid "conf.lower is ignored for multi-state data"
-msgstr ""
+msgstr "conf.lower est ignoré pour les données multi-états"
 
 msgid "influence argument must be numeric or logical"
-msgstr ""
+msgstr "l'argument d'influence doit être numérique ou logique"
 
 msgid "multi-state computation doesn't support \""
-msgstr ""
+msgstr "les calculs multi-états ne prennent pas en charge \""
 
 msgid "a subject has overlapping time intervals"
-msgstr ""
+msgstr "un sujet a des intervallles qui se recouvrent dans le temps"
 
 msgid "subject(s) with time gaps, results are questionable"
-msgstr ""
+msgstr "sujet(s) avec des trous dans le temps, les résultats sont interrogeables"
 
 msgid "wrong length for p0"
-msgstr ""
+msgstr "longueur incorrecte pour p0"
 
 msgid "p0 must be a numeric vector that adds to 1"
-msgstr ""
+msgstr "p0 doit être un vecteur numérique qui s'ajoute à 1"
 
 msgid "start.time has removed all the observations from at least one curve"
-msgstr ""
+msgstr "start.time a supprimé toutes les observations d'au moins une courbe"
 
 msgid "multi-state survfit supports only a robust variance"
-msgstr ""
+msgstr "survfit multi-états ne prend en charge qu'une variance robuste"
 
 msgid "an id statement is required for start,stop data"
-msgstr ""
+msgstr "une déclaration d'identifiant est nécessaire pour les données start stop"
 
 msgid "an id value appears on more than one cluster"
-msgstr ""
+msgstr "une valeur d'identifiant apparaît sur plus d'un cluster"
 
 msgid "no one at risk for one of the curves, at the"
-msgstr ""
+msgstr "rien pour le risque sur l'une des courbes, pour le"
 
 msgid "default time 0; specify a start.time"
 msgstr "l'heure vaut 0 par défaut ; spécifier un start.time"
