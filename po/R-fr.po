@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-25 13:06+0000\n"
+"PO-Revision-Date: 2026-12-26 12:35+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -1744,7 +1744,7 @@ msgid "type argument must be character"
 msgstr ""
 
 msgid "invalid value for 'type'"
-msgstr ""
+msgstr "valeur incorrecte pour 'type'"
 
 msgid "only stype=1, ctype=1 implimented for multi-state data"
 msgstr ""
@@ -1786,52 +1786,52 @@ msgid "no one at risk for one of the curves, at the"
 msgstr ""
 
 msgid "default time 0; specify a start.time"
-msgstr ""
+msgstr "l'heure vaut 0 par défaut ; spécifier un start.time"
 
 msgid "entry argument must be TRUE/FALSE"
-msgstr ""
+msgstr "l'argument d'entrée doit valoir TRUE / FALSE"
 
 msgid "y must be a Surv object"
-msgstr ""
+msgstr "y doit être un objet Surv"
 
 msgid "Can only handle right censored or counting data"
-msgstr ""
+msgstr "Ne peut traiter que des données censurées à droite ou des données de comptage"
 
 msgid "x must be a factor"
-msgstr ""
+msgstr "x doit être un facteur"
 
 msgid "all observations removed by start.time"
-msgstr ""
+msgstr "toutes les observations ont été supprimées par start.time"
 
 msgid "id or cluster option required"
-msgstr ""
+msgstr "l'option id ou cluster doit être fournie"
 
 msgid "influence argument must be 0, 1, 2, or 3"
-msgstr ""
+msgstr "l'argument pour l'influence doit valoir 0, 1, 2, ou 3"
 
 msgid "robust=FALSE implies influence=FALSE"
-msgstr ""
+msgstr "robust=FALSE implique que influence=FALSE"
 
 msgid "start.time ="
-msgstr ""
+msgstr "start.time ="
 
 msgid "is greater than all time points."
-msgstr ""
+msgstr "est supérieur à tous les points temporels."
 
 msgid "survfitTurnbull not appropriate for counting process data"
-msgstr ""
+msgstr "survfitTurnbull n'est pas utilisable pour les données du processus de comptage"
 
 msgid "survfitms object has no states component"
-msgstr ""
+msgstr "l'objet survfitms n'a pas de composant d'états"
 
 msgid "survfitms object has no states dimension"
-msgstr ""
+msgstr "l'objet survfitms n'a pas la dimension des états"
 
 msgid "single subscript must be numeric"
-msgstr ""
+msgstr "l'indiçage seul doit être numérique"
 
 msgid "single index subscripts are not supported for a survfit objet with both data and state dimesions"
-msgstr ""
+msgstr "l'indiçage des index seuls n'est pas pris en charge pour un objet survfit avec les dimensions à la fois des données et des états"
 
 msgid "Transform function must be 1 to 1"
 msgstr "La fonction de transformation doit être de 1 à 1"
