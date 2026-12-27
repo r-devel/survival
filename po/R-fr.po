@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: survival 3.8-14\n"
 "POT-Creation-Date: 2026-12-18 18:13\n"
-"PO-Revision-Date: 2026-12-27 07:09+0000\n"
+"PO-Revision-Date: 2026-12-27 12:30+0000\n"
 "Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <https://translate.rx.studio/projects/the-r-project-recommended-packages/survival-r-files/fr/>\n"
 "Language: fr\n"
@@ -883,7 +883,7 @@ msgid "is out of range"
 msgstr "est hors intervalle"
 
 msgid "data set has no non-missing observations"
-msgstr ""
+msgstr "l'ensemble de données contient des observations absentes"
 
 msgid "The coxph call is missing a formula!"
 msgstr "Il manque une formule dans l'appel de coxph !"
@@ -970,91 +970,91 @@ msgid "The graphical argument 'type' is not allowed"
 msgstr "L'argument graphique 'type' n'est pas autorisé"
 
 msgid "the mark option is deprecated, use mark.time=TRUE along with pch for the character"
-msgstr ""
+msgstr "l'option mark est obsolète, utiliser mark.time=TRUE avec pch pour le caractère"
 
 msgid "cannot have both xlim and xmax arguments, xmax ignored"
-msgstr ""
+msgstr "impossible d'avoir simultanément les arguments xlim et xmax, xmax est ignoré"
 
 msgid "cannot have both xlim and firstx arguments"
-msgstr ""
+msgstr "impossible d'avoir simultanément les arguments xlim et firstx"
 
 msgid "cannot have both ylim and ymin arguments"
-msgstr ""
+msgstr "impossible d'avoir simultanément les arguments ylim et ymin"
 
 msgid "Primary argument much be a coxph object"
-msgstr ""
+msgstr "L'argument primaire doit être un objet coxph"
 
 msgid "Invalid terms argument"
-msgstr ""
+msgstr "Argument terms incorrect"
 
 msgid "a name given in the terms argument not found in the model"
-msgstr ""
+msgstr "un nom fourni dans l'argument terms n'a pas été trouvé dans le modèle"
 
 msgid "Data is not the same size as it was in the original fit"
-msgstr ""
+msgstr "Les données n'ont pas la même taille que celle de l'ajustement original"
 
 msgid "New data has a strata not found in the original model"
-msgstr ""
+msgstr "Les nouvelles données ont un strata non trouvé dans le modèle original"
 
 msgid "New data has a different survival type than the model"
-msgstr ""
+msgstr "Les nouvelles données ont un type de survie différent de celui du modèle"
 
 msgid "Collapse vector is the wrong length"
-msgstr ""
+msgstr "Longueur incorrecte du vecteur de repli"
 
 msgid "Primary argument much be a coxphms object"
-msgstr ""
+msgstr "L'argument primaire doit être un objet coxphms"
 
 msgid "strata reference unfinished"
-msgstr ""
+msgstr "la référence strata est infinie"
 
 msgid "predict.coxphms not complete for type expected, survival and terms"
-msgstr ""
+msgstr "predict.coxphms n'est pas finalisé pour le type attendu, la survie et les termes"
 
 msgid "predicted survival must be from the start of the curve"
-msgstr ""
+msgstr "la survie prédite doit être à partir du début de la courbe"
 
 msgid "invalid terms component of  object"
-msgstr ""
+msgstr "le composant terms de l'objet est incorrect"
 
 msgid "Predictions not available for sparse models"
-msgstr ""
+msgstr "Les prédictions ne sont pas disponibles pour les modèles sparse"
 
 msgid "Must be an addreg object"
-msgstr ""
+msgstr "Doit être un objet addreg"
 
 msgid "Input is not valid"
-msgstr ""
+msgstr "Entrée incorrecte"
 
 msgid "Invalid object"
-msgstr ""
+msgstr "Objet incorrect"
 
 msgid "Penalized print function can't be used for a null model"
-msgstr ""
+msgstr "La fonction pénalisée d'impression ne peut pas être utilisée pour un modèle nul"
 
 msgid "input must be a pyears object"
-msgstr ""
+msgstr "l'entrée doit être un objet pyears"
 
 msgid "the"
-msgstr ""
+msgstr "les"
 
 msgid "argument(s) must be single logical values"
-msgstr ""
+msgstr "arguments doivent être des valeurs booléennes seules"
 
 msgid "conf.level must be a single numeric between 0 and 1"
-msgstr ""
+msgstr "conf.level doit être une seule valeur numérique entre 0 et 1"
 
 msgid "scale must be a value > 0"
-msgstr ""
+msgstr "scale doit être une valeur > 0"
 
 msgid "programming length error, notify package author"
-msgstr ""
+msgstr "erreur de longueur de programmation, veuillez en informer l'auteur du package"
 
 msgid "There are no observations to print."
-msgstr ""
+msgstr "Aucune observation à imprimer."
 
 msgid "No information available using start.time ="
-msgstr ""
+msgstr "Aucune information disponible si start.time ="
 
 msgid "."
 msgstr ""
@@ -1063,118 +1063,118 @@ msgid "There are no events to print.  Please use the option"
 msgstr ""
 
 msgid "censored=TRUE with the summary function to see the censored"
-msgstr ""
+msgstr "censored=TRUE avec la fonction summary pour voir les"
 
 msgid "observations."
-msgstr ""
+msgstr "observations censurées."
 
 msgid "No rows remain using start.time ="
-msgstr ""
+msgstr "Il ne reste plus aucune ligne en utilisant start.time ="
 
 msgid "Object is not the result of survdiff"
-msgstr ""
+msgstr "L'objet n'est pas le résultat de survdiff"
 
 msgid "Invalid data"
-msgstr ""
+msgstr "Données incorrectes"
 
 msgid "Truncation point for the mean is < smallest survival"
-msgstr ""
+msgstr "Le point de troncature pour la moyenne est < à la survie la plus petite"
 
 msgid "Invalid value for rmean option"
-msgstr ""
+msgstr "Valeur incorrecte de l'option rmean"
 
 msgid "Penalized fits must have an intercept!"
-msgstr ""
+msgstr "Les ajustements pénalisés doivent avoir une valeur à l'origine !"
 
 msgid "fit argument must be a survfit object"
-msgstr ""
+msgstr "l'argument d'ajustement doit être un objet survfit"
 
 msgid "requested time points are beyond the end of one or more curves"
-msgstr ""
+msgstr "les points temporels demandés se trouvent au-delà de la fin d'une ou de plusieurs courbes"
 
 msgid "unknown type"
-msgstr ""
+msgstr "type inconnu"
 
 msgid "Invalid value for theta"
-msgstr ""
+msgstr "Valeur incorrecte de theta"
 
 msgid "Too few degrees of freedom"
-msgstr ""
+msgstr "Trop peu de degrés de liberté"
 
 msgid "`nterm' too small for df="
-msgstr ""
+msgstr "'nterm' est trop petit pour df="
 
 msgid "Too few basis functions"
-msgstr ""
+msgstr "Trop peu de fonctions de base"
 
 msgid "Invalid values for Boundary.knots"
-msgstr ""
+msgstr "valeurs incorrectes pour Boundary.knots"
 
 msgid "combine must be an increasing vector of positive integers"
-msgstr ""
+msgstr "combine doit être un vecteur d'entiers positifs croissants"
 
 msgid "wrong length for combine"
-msgstr ""
+msgstr "longueur incorrecte pour combine"
 
 msgid "Argment must be the result of a call to pspline"
-msgstr ""
+msgstr "L'argument doit être le résultat d'un appel à pspline"
 
 msgid "Pyears cannot have interaction terms"
-msgstr ""
+msgstr "Pyears ne peut pas avoir de termes d'interaction"
 
 msgid "No rate table specified"
-msgstr ""
+msgstr "Aucune table des taux n'a été spécifiée"
 
 msgid "Invalid rcall argument"
-msgstr ""
+msgstr "Argument incorrect de rcall"
 
 msgid "Variable not found in the ratetable:"
-msgstr ""
+msgstr "Variable non trouvée dans la table des taux :"
 
 msgid "Follow-up time must appear in the formula"
-msgstr ""
+msgstr "Le temps de suivi doit apparaître dans la formule"
 
 msgid "Negative follow up time"
-msgstr ""
+msgstr "Temps de suivi négatif"
 
 msgid "Y has too many columns"
-msgstr ""
+msgstr "Y a trop de colonnes"
 
 msgid "Negative survival time"
-msgstr ""
+msgstr "Temps de survie négatif"
 
 msgid "observations with an event and 0 follow-up time,"
-msgstr ""
+msgstr "observations avec un événement et un temps de suivi à 0,"
 
 msgid "any rate calculations are statistically questionable"
-msgstr ""
+msgstr "seuls les calculs de taux sont interrogeables statistiquement"
 
 msgid "Only right-censored and counting process survival types are supported"
-msgstr ""
+msgstr "Seuls les types de survie censurés à droite et les processus de comptage sont pris en charge"
 
 msgid "Data set has 0 observations"
-msgstr ""
+msgstr "Ensemble de données avec 0 observation"
 
 msgid "Cannot deal with models that contain an offset"
-msgstr ""
+msgstr "Impossible de traiter les modèles qui contiennent un décalage"
 
 msgid "pyears cannot handle stratified Cox models"
-msgstr ""
+msgstr "pyears ne peut pas traiter les modèles Cox stratifiés"
 
 msgid "Invalid ratetable"
-msgstr ""
+msgstr "ratetable incorrecte"
 
 msgid "more than one type=4 in a rate table"
-msgstr ""
+msgstr "type=4 figure plus d'une fois dans une table des taux"
 
 msgid "ratetable does not have expected shape"
-msgstr ""
+msgstr "ratetable n'a pas la forme attendue"
 
 msgid "Must be a survfit object"
-msgstr ""
+msgstr "Doit être un objet survfit"
 
 msgid "quantiles are not a well defined quantity for multi-state models"
-msgstr ""
+msgstr "les quantiles sont des quantités pas définies clairement pour les modèles multi-états"
 
 msgid "invalid probability"
 msgstr "probabilité incorrecte"
